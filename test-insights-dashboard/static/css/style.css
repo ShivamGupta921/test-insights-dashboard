@@ -1,0 +1,19 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f6f7fb; color:#222; }
+header { background:#0b5cff; color:white; padding:18px 24px; }
+header h1 { margin:0 }
+main { padding:20px; max-width:1100px; margin: 20px auto; }
+#upload { background:white; padding:12px; border-radius:6px; margin-bottom:16px; }
+.cards { display:flex; gap:12px; margin:18px 0; }
+.card { background:white; padding:16px; border-radius:8px; flex:1; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,0.06) }
+.chart-panel { background:white; padding:12px; border-radius:8px; margin-bottom:12px; box-shadow:0 2px 6px rgba(0,0,0,0.06) }
+#charts { display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:12px; }
+#runsTable { width:100%; border-collapse:collapse; background:white; border-radius:6px; overflow:hidden; }
+#runsTable th, #runsTable td { padding:8px 10px; border-bottom:1px solid #eee; text-align:left; }
+#uploadForm { display:flex; gap:8px; align-items:center; }
+button { padding:8px 12px; border:none; background:#0b5cff; color:white; border-radius:6px; cursor:pointer; }
+button:hover { opacity:0.95; }
+footer { text-align:center; padding:12px; color:#666; }
+@media(max-width:900px){
+  #charts { grid-template-columns: 1fr; }
+  .cards { flex-direction:column; }
+}

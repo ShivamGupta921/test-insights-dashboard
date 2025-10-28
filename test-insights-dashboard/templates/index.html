@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Test Insights Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Test Insights Dashboard</h1>
+      <p>Quick view of your test runs, trends, and project-level stats</p>
+      <p>A project by Karen, Harini, Rushi, Shivam</p>
+    </header>
+
+    <main>
+      <section id="upload">
+        <h2>Upload Test Result (JSON)</h2>
+        <form id="uploadForm">
+          <input type="file" id="fileInput" accept=".json" />
+          <button type="submit">Upload</button>
+        </form>
+        <div id="uploadMsg"></div>
+      </section>
+
+      <section id="summary" class="cards">
+        <div class="card">
+          <h3>Total Tests</h3>
+          <div id="totalTests">-</div>
+        </div>
+        <div class="card">
+          <h3>Passed</h3>
+          <div id="passedTests">-</div>
+        </div>
+        <div class="card">
+          <h3>Failed</h3>
+          <div id="failedTests">-</div>
+        </div>
+        <div class="card">
+          <h3>Skipped</h3>
+          <div id="skippedTests">-</div>
+        </div>
+      </section>
+
+      <section id="charts">
+        <div class="chart-panel">
+          <h3>Pass/Fail/Skip</h3>
+          <canvas id="pieChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <h3>Runs Over Time (Total Passed per day)</h3>
+          <canvas id="lineChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <h3>Project Breakdown</h3>
+          <canvas id="barChart"></canvas>
+        </div>
+      </section>
+
+      <section id="runsList">
+        <h3>Uploaded Runs</h3>
+        <table id="runsTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Project</th>
+              <th>Module</th>
+              <th>Date</th>
+              <th>Total</th>
+              <th>Passed</th>
+              <th>Failed</th>
+              <th>Skipped</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <small>Built for hackathon — Test Insights Dashboard</small>
+    </footer>
+
+    <script src="/static/js/dashboard.js"></script>
+  </body>
+</html>

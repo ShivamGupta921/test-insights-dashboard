@@ -1,0 +1,9 @@
+{
+  "project": "Login API",
+  "module": "Auth",
+  "total": 50,
+  "passed": 45,
+  "failed": 3,
+  "skipped": 2,
+  "date": "2025-10-24"
+}
